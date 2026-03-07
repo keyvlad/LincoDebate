@@ -507,4 +507,7 @@ h3 {
   gap: 60px;
 }
 
+.latest-news__section{
+  padding: 64px 0px 64px 0px;
+}
 }
